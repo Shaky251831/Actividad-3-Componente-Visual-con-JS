@@ -1,6 +1,7 @@
 # Actividad 3: Componente Visual con JS - Carrusel Dinámico
 
-### 1. Portada 
+### Portada 
+
 * **Alumna:** Marquez Agustin Briseida.
 * **Curso:** 2026 Verano 7 a 10 - Programación Web.
 
@@ -9,7 +10,7 @@
 
 ---
 
-### 2. Instalación
+### Instalación.
 Para poner este componente en cualquier documento HTML, se debe de arrastrar las carpetas de recursos al espacio de trabajo e incluir en el archivo base:
 
 ```html
@@ -20,7 +21,7 @@ Para poner este componente en cualquier documento HTML, se debe de arrastrar las
 ```
 
 ---
-### 3. Ejemplos de uso (Código Embebido)
+### Ejemplos de uso (Código Embebido).
 
 Para integrar y poner en funcionamiento del carrusel de series coreanas, se debe de poner la estructura en el archivo HTML y despues realizar la instancia de la clase desde JavaScript.
 
@@ -46,6 +47,9 @@ new CarruselReutilizable('carrusel-series', fotosSeriesCoreanas);
 ```
 ---
 
-## Evidencias
+## Captura de Pantalla.
 
 <img width="589" height="312" alt="Captura" src="https://github.com/user-attachments/assets/d5a19112-bdd7-47bc-a0e7-12e341664181" />
+
+## Video Demostrativo.
+
